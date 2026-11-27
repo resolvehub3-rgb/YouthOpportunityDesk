@@ -34,6 +34,8 @@ export default defineConfig(() => {
       },
     },
     server: {
+      // Allow dev server access from other devices on the same network (mobile testing).
+      host: true,
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',

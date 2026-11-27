@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import { Bookmark, Lock, Menu, X } from 'lucide-react';
+import { Bookmark, Lock, Menu, Radar, X } from 'lucide-react';
 import { BrandMark } from '../common/BrandMark';
 import { useAuth } from '../../contexts/AuthContext';
 import { useBookmarks } from '../../contexts/BookmarkContext';
@@ -36,6 +36,12 @@ export function PublicNavbar() {
         >
           <NavLink to="/opportunities" className={linkClass}>
             Opportunities
+          </NavLink>
+          <NavLink to="/scam-radar" className={linkClass}>
+            <span className="inline-flex items-center gap-1.5">
+              <Radar className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Scam Radar</span>
+            </span>
           </NavLink>
           <NavLink to="/categories/internships" className={linkClass}>
             Categories
@@ -99,6 +105,14 @@ export function PublicNavbar() {
               className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-800 hover:bg-slate-50"
             >
               Opportunities
+            </Link>
+            <Link
+              to="/scam-radar"
+              onClick={() => setMobileOpen(false)}
+              className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-800 hover:bg-slate-50 flex items-center gap-2"
+            >
+              <Radar className="w-4 h-4" aria-hidden="true" />
+              <span>Scam Radar</span>
             </Link>
             <Link
               to="/categories/internships"

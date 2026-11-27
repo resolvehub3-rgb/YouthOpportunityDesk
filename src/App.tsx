@@ -6,6 +6,7 @@ import { HomePage } from './pages/public/HomePage';
 import { OpportunitiesPage } from './pages/public/OpportunitiesPage';
 import { OpportunityDetailPage } from './pages/public/OpportunityDetailPage';
 import { SavedOpportunitiesPage } from './pages/public/SavedOpportunitiesPage';
+import { ScamRadarPage } from './pages/public/ScamRadarPage';
 import {
   AboutPage,
   HowItWorksPage,
@@ -62,6 +63,14 @@ export default function App() {
               element={
                 <PublicLayout>
                   <SavedOpportunitiesPage />
+                </PublicLayout>
+              }
+            />
+            <Route
+              path="/scam-radar"
+              element={
+                <PublicLayout>
+                  <ScamRadarPage />
                 </PublicLayout>
               }
             />
