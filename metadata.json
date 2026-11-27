@@ -1,0 +1,6 @@
+{
+  "name": "Youth Opportunity Desk",
+  "description": "A nonpartisan opportunity discovery, verification, and AI guidance platform helping young people find credible internships, scholarships, training, and funding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
